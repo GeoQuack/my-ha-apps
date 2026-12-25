@@ -1,0 +1,25 @@
+name: Spoolman
+slug: spoolman_custom
+version: "0.27.1"
+description: Official Spoolman image with reverse proxy configuration
+arch:
+  - amd64
+  - aarch64
+image: ghcr.io/donkie/spoolman
+legacy: true
+init: true
+ports:
+  8000/tcp: 7912
+map:
+  - addon_config:rw
+environment:
+  # Keep SQLite data in HA's persistent add-on folder
+  SPOOLMAN_DIR_DATA: /config
+options:
+  FORWARDED_ALLOW_IPS: "127.0.0.0/8, 172.30.32.0/23"
+  SPOOLMAN_ALLOWED_HOSTS: "spoolman.yourdomain.com"
+schema:
+  FORWARDED_ALLOW_IPS: str?
+  SPOOLMAN_ALLOWED_HOSTS: str?
+  SPOOLMAN_CORS_ORIGIN: str?
+  SPOOLMAN_BASE_PATH: str?
