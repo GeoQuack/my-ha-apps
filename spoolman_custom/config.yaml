@@ -5,7 +5,6 @@ description: Official Spoolman image with reverse proxy configuration
 arch:
   - amd64
   - aarch64
-image: ghcr.io/donkie/spoolman
 legacy: true
 init: true
 ports:
@@ -18,8 +17,10 @@ environment:
 options:
   FORWARDED_ALLOW_IPS: "127.0.0.0/8, 172.30.32.0/23"
   SPOOLMAN_ALLOWED_HOSTS: "spoolman.yourdomain.com"
+  SPOOLMAN_LOGGING_LEVEL: "INFO"
 schema:
   FORWARDED_ALLOW_IPS: str?
   SPOOLMAN_ALLOWED_HOSTS: str?
   SPOOLMAN_CORS_ORIGIN: str?
   SPOOLMAN_BASE_PATH: str?
+  SPOOLMAN_LOGGING_LEVEL: list(DEBUG|INFO|WARNING|ERROR|CRITICAL)
