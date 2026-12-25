@@ -8,9 +8,11 @@
       "customType": "regex",
       "managerFilePatterns": [
         "/^spoolman_custom/config\\.yaml$/"
+        "/^spoolman_custom/build\\.yaml$/"
       ],
       "matchStrings": [
         "version:\\s*\"(?<currentValue>[^\"]+)\""
+        "ghcr\\.io/donkie/spoolman:(?<currentValue>[^\\s]+)"
       ],
       "depNameTemplate": "ghcr.io/donkie/spoolman",
       "datasourceTemplate": "docker",
