@@ -8,7 +8,7 @@ Keep track of your 3D-printer filament spool inventory using the official [Donki
 | --- | --- | --- | --- |
 | `FORWARDED_ALLOW_IPS` | No | `127.0.0.0/8, 172.30.32.0/23` | Comma-separated IPs or CIDR ranges trusted for `X-Forwarded-For` and `X-Forwarded-Proto` headers. The default trusts Home Assistant's `hassio` network (including Nginx Proxy Manager). |
 | `SPOOLMAN_ALLOWED_HOSTS` | No | `spoolman.yourdomain.com` | Comma-separated hostnames allowed to access Spoolman (no `https://` or port). |
-| `SPOOLMAN_CORS_ORIGIN` | No | *(unused)* | Allowed CORS origin(s), including `http://` or `https://` (useful if Mainsail or Fluidd connects directly from another origin). |
+| `SPOOLMAN_CORS_ORIGIN` | No | *(unused)* | Allowed CORS origin(s), including `http://` or `https://` (useful if Mainsail or Fluidd connects directly from another origin. e.g., `http://my3Dprinter.local` or `https://fluid.local`). |
 | `SPOOLMAN_BASE_PATH` | No | *(unused)* | Subpath prefix (e.g., `/spoolman`) if hosting under a subpath instead of a dedicated subdomain. |
 
 ## Reverse Proxy Setup (Nginx Proxy Manager)
