@@ -26,4 +26,6 @@ configuration:
       Controls Spoolman's log verbosity. DEBUG logs every SQL statement and
       request detail; INFO is recommended for normal use.
 network:
-  8000/tcp: Spoolman Web UI and API. (Port 8000 - Docker container/network, port 7912 default host port.)
+  8000/tcp: 
+    Spoolman Web UI and API. (Port 8000 - Docker container/network, port 7912
+    default host port.)
